@@ -1,4 +1,6 @@
 package pl.vistula.printhub.controller;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
@@ -29,6 +31,14 @@ public class CustomerController {
         return service.findAll();
     }
 
+    // GET /api/customers/statistics
+    @GetMapping("/statistics")
+    public Map<String, Object> statistics() {
+        Map<String, Object> stats = new LinkedHashMap<>();
+        stats.put("totalCustomers", service.count());
+        stats.put("contributorStudentId", "73477");
+        return stats;
+    }
     // GET /api/customers/5
 
     @GetMapping("/{id}")
