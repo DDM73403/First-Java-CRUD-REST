@@ -125,5 +125,7 @@ Example error response (404):
 
 ## Pull Requests
 
-- Partner's PR merged into this repository (statistics endpoint): _link coming_
-- My PR merged into my partner's repository: _link coming_
+- Partner's PR merged into this repository (statistics endpoint, by kuna73477):
+  https://github.com/DDM73403/First-Java-CRUD-REST/pull/1
+- My PR in my partner's repository (statistics endpoint, by DDM73403):
+  https://github.com/kuna73477/First-Java-CRUD-REST/pull/1
